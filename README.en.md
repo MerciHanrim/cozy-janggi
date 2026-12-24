@@ -4,7 +4,10 @@
 
 A 3D game of janggi, Korean chess, played on the wooden floor of a traditional Korean house. Free for Windows, no installation needed.
 
-> **The game itself is in Korean only.** To play janggi in English, try my [web janggi](https://korea-janggi.pages.dev). It is a separate, simpler game that runs in any browser, including on phones, and supports seven languages.
+> **Which janggi is for you?** The text and voices in this game are in Korean only.
+>
+> - **If you read Korean**, I recommend this one, Cozy Janggi. It has the coach, game review, 400 puzzles and more opponents.
+> - **If you would rather play in English**, try my [web janggi](https://korea-janggi.pages.dev). It is a separate, simpler game that runs in any browser, including on phones, and supports seven languages.
 
 ![A tour of Cozy Janggi: the title screen, a game, the coach, a puzzle and a game review](images/play.gif)
 
