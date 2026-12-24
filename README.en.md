@@ -6,7 +6,7 @@ A 3D game of janggi, Korean chess, played on the wooden floor of a traditional K
 
 > **Which janggi is for you?** The text and voices in this game are in Korean only.
 >
-> - **If you read Korean**, I recommend this one, Cozy Janggi. It has the coach, game review, 400 puzzles and more opponents.
+> - **If you read Korean**, I recommend this one, Cozy Janggi. It has the coach, game review, 400 janggi puzzles and more opponents.
 > - **If you would rather play in English**, try my [web janggi](https://korea-janggi.pages.dev). It is a separate, simpler game that runs in any browser, including on phones, and supports seven languages.
 
 ![A tour of Cozy Janggi: the title screen, a game, the coach, a puzzle and a game review](images/play.gif)
@@ -18,7 +18,7 @@ A 3D game of janggi, Korean chess, played on the wooden floor of a traditional K
 - **Play** : thirteen computer opponents, rated from 350 to 3140. The game suggests one that suits you, and offers handicap and timed games. The ratings are only meaningful inside this game.
 - **Play with a coach** : when you make a big mistake, the coach explains why and lets you try again.
 - **Review** : step through a finished game, see how your winning chances changed, and see better moves.
-- **Solve puzzles** : 400 checkmate puzzles, from one move to five.
+- **Solve janggi puzzles** : 400 puzzles where you find the checkmate, from one move to five. In Korean they are called *bakbo* (박보).
 - **Play with a friend** : connect two PCs with an invite code. This works best on the same Wi-Fi. Between different homes it may not work, depending on the router.
 - **Learn** : learn how each piece moves and what it is for by playing the moves yourself.
 - **Read** : six old stories about janggi, and an illustrated glossary of janggi terms.
