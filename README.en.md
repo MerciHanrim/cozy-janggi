@@ -2,14 +2,9 @@
 
 [한국어](README.md) | **English**
 
-A 3D game of janggi, Korean chess, played on the wooden floor of a traditional Korean house. Free for Windows, no installation needed.
+A 3D game of janggi, Korean chess, played on the wooden floor of a traditional Korean house. Free for Windows, no installation needed. In English and Korean.
 
-> **Which janggi is for you?** The text and voices in this game are in Korean only.
->
-> - **If you read Korean**, I recommend this one, Cozy Janggi. It has the coach, game review, 400 janggi puzzles and more opponents.
-> - **If you would rather play in English**, try my [web janggi](https://korea-janggi.pages.dev). It is a separate, simpler game that runs in any browser, including on phones, and supports seven languages.
-
-![A tour of Cozy Janggi: the title screen, a game, the coach, a puzzle and a game review](images/play.gif)
+![A tour of Cozy Janggi: the title screen, a game, the coach, a puzzle and a game review](images/en/play.gif)
 
 **[Download Cozy Janggi](../../releases/latest)**
 
@@ -23,19 +18,33 @@ A 3D game of janggi, Korean chess, played on the wooden floor of a traditional K
 - **Learn** : learn how each piece moves and what it is for by playing the moves yourself.
 - **Read** : six old stories about janggi, and an illustrated glossary of janggi terms.
 
+New to janggi? Start with **Learn janggi** on the title screen. The pieces keep their traditional Chinese characters, and the game writes them next to their English names, like 車 chariot, so you can pick them up as you play.
+
+| Game review | Coach |
+|---|---|
+| ![The review screen with winning chances after each move](images/en/review.png) | ![The coach explaining a big mistake](images/en/coach.png) |
+
 ## Getting started
 
-1. Download `CozyJanggi_v1.0_NoInstall.zip` from [Releases](../../releases/latest).
+1. Download `CozyJanggi_v1.1_NoInstall.zip` from [Releases](../../releases/latest).
 2. **Extract the zip first.** The game does not run properly from inside the zip.
-3. Run `쉼터 장기.exe` in the extracted folder.
+3. Run `쉼터 장기.exe` in the extracted folder. It is the file with the green 楚 icon. (쉼터 장기 is the Korean name of the game.)
 
 Windows may show a "Windows protected your PC" message the first time. It appears because this is a small free game without a code signing certificate. If you downloaded the file from this page, click **More info**, then **Run anyway**.
 
-The game needs 64-bit Windows.
+- The game needs 64-bit Windows.
+- It starts in Korean on a Korean Windows and in English on any other. You can change the language at the top of **Settings** (설정).
+- The voices that call *janggun* (check) and *meonggun* (check answered) are in Korean, with a short English note on the screen. Saved game files use Korean notation.
+- If the game feels slow, set **Graphics** to **Light** in Settings.
+- Your rating and past games are kept in `%APPDATA%\Janggi3D`, so they stay when you move to a new version.
 
 ## Questions and problems
 
-Please open an [issue](../../issues). English is welcome. Issues are public, so please check any log file before you attach it: logs contain your moves, errors, your Windows version and the name of your graphics card.
+Please open an [issue](../../issues). English is welcome, and so are corrections if any of the English in the game sounds odd. Issues are public, so please check any log file before you attach it: logs contain your moves, errors, your Windows version and the name of your graphics card.
+
+## On a phone or in a browser
+
+Cozy Janggi runs only on Windows. On a phone or in a browser, you can play my [web janggi](https://korea-janggi.pages.dev), which supports seven languages. It is a **separate, simpler game**, not a web version of Cozy Janggi, so ratings and past games are not shared.
 
 ## How it was made
 
