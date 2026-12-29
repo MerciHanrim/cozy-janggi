@@ -4,7 +4,7 @@
 
 A 3D game of janggi, Korean chess, played on the wooden floor of a traditional Korean house. Free for Windows, no installation needed. In English and Korean.
 
-![A tour of Cozy Janggi: the title screen, a game, the coach, a puzzle and a game review](images/en/play.gif)
+![A tour of Cozy Janggi: the title screen, a game, the garden, the coach, a puzzle and a game review](images/en/play.gif)
 
 **[Download Cozy Janggi](../../releases/latest)**
 
@@ -26,7 +26,7 @@ New to janggi? Start with **Learn janggi** on the title screen. The pieces keep 
 
 ## Getting started
 
-1. Download `CozyJanggi_v1.1_NoInstall.zip` from [Releases](../../releases/latest).
+1. Download `CozyJanggi_v1.2_NoInstall.zip` from [Releases](../../releases/latest).
 2. **Extract the zip first.** The game does not run properly from inside the zip.
 3. Run `쉼터 장기.exe` in the extracted folder. It is the file with the green 楚 icon. (쉼터 장기 is the Korean name of the game.)
 
@@ -48,7 +48,7 @@ Cozy Janggi runs only on Windows. On a phone or in a browser, you can play my [w
 
 ## How it was made
 
-Hanrim planned the game and decided how it looks and works. The code and tests were made together with Claude, an AI by Anthropic. The background pictures were made with GPT, and the voices are AI-generated.
+Hanrim planned the game and decided how it looks and works. The code and tests were made together with Claude, an AI by Anthropic. The background pictures were made with GPT, the garden picture with Z-Image, and the voices are AI-generated.
 
 ## Credits and license
 
