@@ -12,10 +12,11 @@ A 3D game of janggi, Korean chess, played on the wooden floor of a traditional K
 
 - **Play** : thirteen computer opponents, rated from 350 to 3140. The game suggests one that suits you, and offers handicap and timed games. The ratings are only meaningful inside this game.
 - **Play with a coach** : when you make a big mistake, the coach explains why and lets you try again.
-- **Review** : step through a finished game, see how your winning chances changed, and see better moves.
-- **Solve janggi puzzles** : 400 puzzles where you find the checkmate, from one move to five. In Korean they are called *bakbo* (박보).
+- **Review** : step through a finished game, see how your winning chances changed, and see better moves. Each move is also shown by its squares, like "H3 → H5".
+- **Solve janggi puzzles** : 400 puzzles where you find the checkmate, from one move to five, in sets of twenty. The game tells you which one to solve next. In Korean they are called *bakbo* (박보).
 - **Play with a friend** : connect two PCs with an invite code. This works best on the same Wi-Fi. Between different homes it may not work, depending on the router.
 - **Learn** : learn how each piece moves and what it is for by playing the moves yourself.
+- **Board coordinates** : the frame is marked A–I and 1–10, like a chessboard. A1 is always at your near left, whichever side you play. You can turn this off in Settings.
 - **Read** : six old stories about janggi, and an illustrated glossary of janggi terms.
 
 New to janggi? Start with **Learn janggi** on the title screen. The pieces keep their traditional Chinese characters, and the game writes them next to their English names, like 車 chariot, so you can pick them up as you play.
@@ -26,17 +27,19 @@ New to janggi? Start with **Learn janggi** on the title screen. The pieces keep 
 
 ## Getting started
 
-1. Download `CozyJanggi_v1.2_NoInstall.zip` from [Releases](../../releases/latest).
+1. Download `CozyJanggi_v1.3_Portable.zip` from [Releases](../../releases/latest).
 2. **Extract the zip first.** The game does not run properly from inside the zip.
 3. Run `쉼터 장기.exe` in the extracted folder. It is the file with the green 楚 icon. (쉼터 장기 is the Korean name of the game.)
 
 Windows may show a "Windows protected your PC" message the first time. It appears because this is a small free game without a code signing certificate. If you downloaded the file from this page, click **More info**, then **Run anyway**.
 
-- The game needs 64-bit Windows.
+- Recommended: 64-bit Windows 10 or later, a graphics card like a GTX 1650, 8 GB of memory (Graphics: Normal). For Graphics: Fine, a card like an RTX 3060 is best.
+- Minimum: integrated graphics from around 2015 or later, 8 GB of memory (Graphics: Light). These are estimates made before testing on many PCs.
 - It starts in Korean on a Korean Windows and in English on any other. You can change the language at the top of **Settings** (설정).
 - The voices that call *janggun* (check) and *meonggun* (check answered) are in Korean, with a short English note on the screen. Saved game files use Korean notation.
 - If the game feels slow, set **Graphics** to **Light** in Settings.
-- Your rating and past games are kept in `%APPDATA%\Janggi3D`, so they stay when you move to a new version.
+- Your rating and past games are kept in `%APPDATA%\Janggi3D`, so they stay when you move to a new version. They do not move with the game folder if you copy it to another PC.
+- Game files saved in v1.3 do not open in v1.2 or earlier. Files saved in earlier versions still open in v1.3.
 
 ## Questions and problems
 
