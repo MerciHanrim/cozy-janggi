@@ -1,87 +1,95 @@
-# 쉼터 장기
+# Cozy Janggi (쉼터 장기)
 
-**한국어** | [English](README.en.md)
+**English** | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-한옥 마루에 앉아 두는 한국 장기입니다. Windows PC에서 설치 없이 무료로 즐길 수 있어요. 한국어와 영어를 지원합니다.
+A 3D game of janggi, Korean chess, played on the wooden floor of a traditional Korean house. Free for Windows. In English, Japanese and Korean.
 
-![시작 화면에서 대국, 마루의 뜰, 명인 지도, 박보 풀기, 복기로 이어지는 쉼터 장기 소개 영상](images/play.gif)
+![A tour of Cozy Janggi: the title screen, a game, the garden, the coach, a puzzle and a game review](screenshots/en/play.gif)
 
-**[쉼터 장기 내려받기](../../releases/latest)**
+**[Download Cozy Janggi](../../releases/latest)**
 
-## 어느 것을 받을까요?
+## Two visual styles
 
-쉼터 장기는 두 가지가 있습니다. 둘 다 무료이고, 상대와 박보, 복기 같은 기능도 같습니다. 다른 점은 화면의 모습과 필요한 PC 사양입니다.
+One game, two looks. Switch any time under **Visual style** in Settings, even in the middle of a game.
 
-| | 쉼터 장기 | 쉼터 장기 2 (시험판) |
-|---|---|---|
-| 모습 | 밝고 가벼운 화면 | 나무와 한지의 결, 해 질 녘 햇살을 살린 실사풍 화면 |
-| 이런 PC에 | 내장 그래픽이나 오래된 노트북 | 게임용 그래픽 카드가 있는 PC |
-| 권장 그래픽 카드 | GTX 1650 정도 | RTX 3060이나 RX 6600 정도 |
-| 버전 | v1.3 | v0.1 시험판 |
-| 받기 | **[내려받기](../../releases/latest)** | **[소개와 내려받기](COZY_JANGGI_2.md)** |
-
-잘 모르겠다면 쉼터 장기를 먼저 받으세요. 나중에 쉼터 장기 2로 점수와 기록을 가져갈 수 있습니다. 아래는 쉼터 장기의 소개입니다.
-
-## 할 수 있는 것
-
-- **대국하기** : 350점 "꼬마 솔이"부터 3140점 "은둔 고수"까지 열세 명의 상대. 실력에 맞는 상대를 추천하고, 상대가 기물을 떼고 두는 접장기와 시간 대국도 있습니다.
-- **명인 지도** : 두는 동안 큰 실수를 하면 까닭을 알려주고, 다시 둘 기회를 줍니다.
-- **복기** : 한 수씩 돌려보며 이길 가능성의 변화와 더 나은 수를 살펴봅니다. 어디에서 어디로 두었는지도 "H3 → H5"처럼 보여줍니다. 기보를 파일로 저장할 수 있습니다.
-- **박보 풀기** : 외통 1수부터 5수까지 400문제. 스무 문제씩 묶여 있고, 다음에 풀 문제를 알려줍니다.
-- **친구와 두기** : 초대 코드로 다른 PC와 함께 둡니다. 같은 와이파이에서 가장 잘 이어지고, 서로 다른 집에서는 공유기에 따라 안 될 수 있습니다.
-- **장기 배우기** : 기물의 움직임과 역할, 장군과 외통까지 직접 두면서 배웁니다.
-- **판 좌표** : 체스판처럼 테두리에 A부터 I, 1부터 10까지 적혀 있습니다. 어느 편으로 두든 내 앞 왼쪽이 A1이고, 설정에서 끌 수 있습니다.
-- **장기 이야기와 도감** : 장기에 얽힌 옛이야기 여섯 편을 읽고, 뜰장·멍군 같은 말을 판 위의 장면으로 살펴봅니다.
-
-| 복기 | 명인 지도 |
+| Classic | Realistic |
 |---|---|
-| ![수마다 이길 가능성을 보여주는 복기 화면](images/review.png) | ![큰 실수의 까닭을 알려주는 명인 지도 화면](images/coach.png) |
+| ![The title screen in the Classic style](screenshots/en/classic.png) | ![The title screen in the Realistic style](screenshots/en/realistic.png) |
+| Bright and light. Good for integrated graphics or an older laptop | Real wood and paper in the evening sun. Good for a PC with a gaming graphics card |
+| Around a GTX 1650 recommended | Around an RTX 3060 or RX 6600 recommended |
 
-## 시작하기
+The game starts in Classic. The opponents, puzzles, review and everything else are the same in both.
 
-1. [Releases](../../releases/latest)에서 `CozyJanggi_v1.3_Portable.zip`을 받습니다.
-2. **압축을 먼저 풉니다.** 압축 파일 안에서 바로 켜면 제대로 돌지 않습니다.
-3. 폴더 안의 `쉼터 장기.exe`를 실행합니다.
+If you played the separate Realistic preview, it is now a visual style of this game. The game offers to merge your previous records the first time it runs, and you can also do it later in Settings.
 
-처음 켤 때 "Windows의 PC 보호" 창이 나올 수 있습니다. 코드 서명 인증서가 없는 작은 무료 게임이라 나오는 안내입니다. 이 페이지에서 받은 파일이 맞다면 아래 그림처럼 "추가 정보"를 누른 뒤 "실행"을 누르세요.
+## What you can do
 
-![Windows의 PC 보호 창에서 추가 정보를 누르고, 이어서 실행을 누르는 순서](images/first_run.png)
+- **Play** : thirteen computer opponents, rated from 350 to 3140. The game suggests one that suits you, and offers handicap and timed games. The ratings are only meaningful inside this game.
+- **Play with a coach** : when you make a big mistake, the coach explains why and lets you try again.
+- **Review** : step through a finished game, see how your winning chances changed, and see better moves. Each move is also shown by its squares, like "H3 → H5".
+- **Solve janggi puzzles** : 400 puzzles where you find the checkmate, from one move to five, in sets of twenty. The game tells you which one to solve next. In Korean they are called *bakbo* (박보).
+- **Play with a friend** : connect two PCs with an invite code. This works best on the same Wi-Fi. Between different homes it may not work, depending on the router.
+- **Learn** : learn how each piece moves and what it is for by playing the moves yourself.
+- **Board coordinates** : the frame is marked A–I and 1–10, like a chessboard. A1 is always at your near left, whichever side you play. You can turn this off in Settings.
+- **Read** : six old stories about janggi, and an illustrated glossary of janggi terms.
 
-- 권장 사양 : Windows 10 이상 64비트, GTX 1650 정도의 그래픽 카드, 메모리 8GB (화질 "보통"). 화질 "곱게"는 RTX 3060 정도가 좋습니다.
-- 최소 사양 : 2015년 무렵 이후의 내장 그래픽, 메모리 8GB (화질 "가볍게"). 여러 PC에서 시험하기 전에 어림한 값입니다.
-- 처음에는 Windows 언어에 맞춰 한국어나 영어로 켜집니다. 설정 맨 위에서 언제든 바꿀 수 있습니다. 장군과 멍군을 부르는 목소리는 한국어입니다.
-- 느리게 느껴지면 설정에서 화질을 "가볍게"로 바꿔 보세요.
-- 점수와 기록은 `%APPDATA%\Janggi3D`에 저장되어, 새 버전으로 바꿔도 남습니다. 게임 폴더를 다른 PC로 옮겨도 점수와 기록은 따라가지 않습니다.
-- v1.3에서 저장한 기보 파일은 v1.2 이하에서 열리지 않습니다. 예전에 저장한 기보는 v1.3에서 그대로 열립니다.
+New to janggi? Start with **Learn janggi** on the title screen. The pieces keep their traditional Chinese characters, and the game writes them next to their English names, like 車 chariot, so you can pick them up as you play.
 
-## 문제가 생겼을 때
+| Game review | Coach |
+|---|---|
+| ![The review screen with winning chances after each move](screenshots/en/review.png) | ![The coach explaining a big mistake](screenshots/en/coach.png) |
 
-어떤 화면에서 무엇을 하다 생긴 일인지 편한 곳에 남겨 주세요.
+## Getting started
 
-- **[블로그 방명록](https://cozyshelter.tistory.com/guestbook)** : GitHub 계정이 없어도 됩니다. 두어 보신 소감도 반갑습니다.
-- **[GitHub Issues](../../issues)** : 화면 사진이나 로그 파일을 함께 올리기 좋습니다.
+Choose one of the two files in [Releases](../../releases/latest).
 
-게임 폴더의 "로그" 폴더에 있는 가장 최근 파일이 있으면 원인을 찾기 쉽습니다. 로그에는 두던 수와 오류, Windows 버전, 그래픽 카드 이름이 적혀 있습니다. Issues는 누구나 볼 수 있으니, 올리기 전에 내용을 한 번 살펴봐 주세요.
+| File | For |
+|---|---|
+| `CozyJanggi_v1.5_Setup.exe` | **Installer.** Adds the game to the Start menu. No administrator rights needed |
+| `CozyJanggi_v1.5_Portable.zip` | **Portable.** Extract the zip first, then run `Cozy Janggi.exe` in the folder |
 
-## 휴대폰이나 브라우저에서 두고 싶다면
+Both contain the same game and share the same records.
 
-쉼터 장기는 Windows PC 전용입니다. 휴대폰이나 브라우저에서는 예전에 따로 만든 [웹 장기](https://korea-janggi.pages.dev)를 둘 수 있고, 일곱 가지 언어를 지원합니다. 쉼터 장기의 웹 버전이 아니라 **서로 다른 게임**이라, 화면과 기능이 다르고 점수와 기록도 이어지지 않습니다.
+Windows may show a "Windows protected your PC" message the first time. It appears because this is a small free game without a code signing certificate. If you downloaded the file from this page, click **More info**, then **Run anyway**.
 
-## 만든 방법
+- Recommended: 64-bit Windows 10 or later, a graphics card like a GTX 1650, 8 GB of memory (Graphics: Normal). For Graphics: Fine or the Realistic style, a card like an RTX 3060 is best.
+- Minimum: integrated graphics from around 2015 or later, 8 GB of memory (Graphics: Light). These are estimates made before testing on many PCs.
+- The installed game starts in the language you pick in the installer. The portable one starts in Korean or Japanese on a Windows in that language, and in English on any other. You can change the language at the top of **Settings** (설정).
+- The voices that call *janggun* (check) and *meonggun* (check answered) are in Korean, with a short English note on the screen. Saved game files use Korean notation.
+- If the game feels slow, choose the Classic style and set **Graphics** to **Light** in Settings.
+- Your rating and past games are kept in `%APPDATA%\Janggi3D`, so they stay when you update or uninstall the game. They do not move with the game folder if you copy it to another PC.
+- Game files saved in v1.3 or later do not open in v1.2 or earlier. Files saved in earlier versions still open.
+- The program file is now `Cozy Janggi.exe`. Windows may ask about network access once more when you play with a friend.
 
-한림(Hanrim)이 기획하고 모습과 동작을 정했으며, 코드와 테스트는 Anthropic의 AI인 Claude와 함께했습니다. 배경 그림은 GPT로, 뜰 그림은 Z-Image로 만들었고, 장군과 멍군을 부르는 목소리는 AI 합성 음성입니다.
+## Questions and problems
 
-## 출처와 라이선스
+Please open an [issue](../../issues). English is welcome, and so are corrections if any of the English in the game sounds odd. Issues are public, so please check any log file before you attach it. Logs are in the `logs` folder next to the game, and contain your moves, errors, your Windows version and the name of your graphics card.
 
-© 2026 한림 (Hanrim). 누구나 무료로 즐길 수 있습니다.
+## On a phone or in a browser
 
-게임을 고치거나, 다른 이름으로 올리거나, 판매하는 것은 허락하지 않습니다. 소개하실 때는 파일을 다시 올리는 대신 이 페이지의 주소를 알려 주세요.
+Cozy Janggi runs only on Windows. On a phone or in a browser, you can play my [web janggi](https://korea-janggi.pages.dev), which supports seven languages. It is a **separate, simpler game**, not a web version of Cozy Janggi, so ratings and past games are not shared.
 
-이 저장소에는 게임의 소스 코드가 들어 있지 않습니다. 함께 들어 있는 아래의 것들은 각각의 라이선스를 따릅니다.
+## How it was made
 
-- **장기 엔진** : [Fairy-Stockfish 14](https://github.com/fairy-stockfish/Fairy-Stockfish/tree/fairy_sf_14), GPLv3. 고치지 않고 별도 프로그램으로 실행합니다. 소스 코드는 Releases에 함께 올려 둡니다.
-- **게임 엔진** : [Godot Engine 4.8](https://godotengine.org), MIT
-- **글꼴** : Noto Serif KR, Yuji Boku, SIL Open Font License 1.1
-- **배경 음악** : HEALING SOUND 417 HZ, sonorahealing (Pixabay)
-- **새소리** : Forest Wind with Birds Singing, Eryliaa (Pixabay)
-- **목소리** : TTS For Free
+Hanrim planned the game and decided how it looks and works. The code and tests were made together with Claude, an AI by Anthropic. The background pictures were made with GPT, the garden and the wood and paper textures with Z-Image, and the voices are AI-generated.
+
+## What is next
+
+See the [changelog](CHANGELOG.md) for what has changed and the [roadmap](ROADMAP.md) for what is planned. Ideas and translation fixes are welcome in [issues](../../issues).
+
+## Credits and license
+
+© 2026–2027 Hanrim. All Rights Reserved.
+
+Cozy Janggi is free to download and play. Reviews, screenshots, streams and gameplay videos are welcome.
+
+Please do not modify, redistribute or sell the game without permission. To share it, link to this page instead of uploading the file again. The full terms are in [LICENSE](LICENSE).
+
+The game's source code is not in this repository. The items below come under their own licenses, listed in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
+
+- **Janggi engine** : [Fairy-Stockfish 14](https://github.com/fairy-stockfish/Fairy-Stockfish/tree/fairy_sf_14), GPLv3. It is unmodified and runs as a separate program. Its source code is available in Releases.
+- **Game engine** : [Godot Engine 4.8](https://godotengine.org), MIT
+- **Fonts** : Noto Serif KR, Noto Serif JP, Yuji Boku, SIL Open Font License 1.1
+- **Music** : HEALING SOUND 417 HZ, sonorahealing (Pixabay)
+- **Birdsong** : Forest Wind with Birds Singing, Eryliaa (Pixabay)
+- **Voices** : TTS For Free

@@ -1,0 +1,10 @@
+name: Idea / 바라는 점
+description: Something you would like to see in the game. 게임에 있으면 좋겠다고 생각한 것
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 바라는 점
+    validations:
+      required: true

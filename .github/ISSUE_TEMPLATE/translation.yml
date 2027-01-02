@@ -1,0 +1,22 @@
+name: Translation fix / 번역 교정
+description: A word or sentence sounds wrong or odd. 어색하거나 틀린 글이 있을 때
+labels: [translation]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / 언어
+      options: [English, 日本語, 한국어]
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: Current text / 지금 글
+      description: Copy the text or attach a screenshot. 글을 옮겨 적거나 화면 사진을 붙여 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Suggested text / 이렇게 고치면 좋겠습니다

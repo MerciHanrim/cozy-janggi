@@ -1,0 +1,36 @@
+name: Bug report / 오류 제보
+description: Something does not work as it should. 게임이 이상하게 움직일 때
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / 무슨 일이 있었나요?
+      description: Which screen were you on, and what did you do just before? 어떤 화면에서 무엇을 하다 생긴 일인지 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / 버전
+      description: Shown on the title screen. 시작 화면에 나옵니다.
+      placeholder: v1.5
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: Visual style / 그림풍
+      options: [Classic / 기본, Realistic / 실사풍, Both or not sure / 둘 다이거나 모름]
+  - type: input
+    id: pc
+    attributes:
+      label: Graphics card / 그래픽 카드
+      placeholder: GTX 1650
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshot or log / 화면 사진이나 로그
+      description: |
+        Logs are in the logs folder next to the game. Issues are public, so please look through the file first.
+        로그는 게임 폴더의 logs 폴더에 있습니다. 누구나 볼 수 있는 곳이니 올리기 전에 내용을 살펴봐 주세요.
