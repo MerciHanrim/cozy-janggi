@@ -8,6 +8,20 @@ A 3D game of janggi, Korean chess, played on the wooden floor of a traditional K
 
 **[Download Cozy Janggi](../../releases/latest)**
 
+## Which one should I get?
+
+There are two versions of the game. Both are free and have the same opponents, puzzles, review and other features. They differ in how they look and in the PC they need.
+
+| | Cozy Janggi | Cozy Janggi 2 (preview) |
+|---|---|---|
+| Look | Bright and light | Realistic wood and paper in the evening sun |
+| Good for | Integrated graphics or an older laptop | A PC with a gaming graphics card |
+| Recommended graphics card | Around a GTX 1650 | Around an RTX 3060 or RX 6600 |
+| Version | v1.3 | v0.1 preview |
+| Get it | **[Download](../../releases/latest)** | **[About and download](COZY_JANGGI_2.en.md)** |
+
+If you are not sure, start with Cozy Janggi. You can bring your rating and past games over to Cozy Janggi 2 later. The rest of this page is about Cozy Janggi.
+
 ## What you can do
 
 - **Play** : thirteen computer opponents, rated from 350 to 3140. The game suggests one that suits you, and offers handicap and timed games. The ratings are only meaningful inside this game.
